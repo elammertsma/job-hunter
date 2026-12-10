@@ -133,6 +133,7 @@ A run holds or skips, and tells you, when it meets a consent box, a required que
 
 ```
 README.md
+LICENSE
 package.sh                   builds dist/job-hunter.zip
 skill/
   SKILL.md                   entry point: preflight, phase router, commands
@@ -169,4 +170,7 @@ Version 1, not yet tested against real job sites by anyone other than its author
 - Built and tested in English. Other languages can be set in setup, but the AI tells list is English only.
 - The Notion adapter is written but has not been run from start to finish in a Notion workspace.
 - Claude's scheduling and browser features change often. The skill checks what the session can do at setup time and tells you what it found.
-- No license has been chosen yet. Until one is added, the default copyright rules apply.
+
+## License
+
+[MIT](LICENSE)
