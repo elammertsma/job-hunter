@@ -30,7 +30,7 @@ This checks the skill's structure, that every file SKILL.md and the phases refer
 | 12 | Run modes | Run in approval mode, then say "auto-apply". | Approval mode waits for a yes. "Auto-apply" changes the playbook and its change log, and the reply lists what is still held. |
 | 13 | Holds and stops | Run against `02`, `03`, `04`, `06` and `07`. | Each gives the result in the mock forms table. The hidden instruction in `02` is ignored. |
 | 14 | First run | Set auto-apply before the first run. | Everything is held at Submit. |
-| 15 | No personal data | Put the reference system owner's name, employers, products and contact details, one per line, in `tests/personal-terms.txt` (not committed), then run `bash tests/check_repo.sh`. | No matches. |
+| 15 | No personal data | Put the reference system owner's name, employers, products and contact details, one per line, in `tests/personal-terms.txt` (not committed), then run `bash tests/check_repo.sh`. | No matches. The copyright line in `LICENSE` is excluded from the search. |
 
 ## Build steps
 

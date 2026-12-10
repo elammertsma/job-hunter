@@ -45,7 +45,7 @@ PY
 
 # 7. Personal data search (terms file is local and not committed)
 if [ -f tests/personal-terms.txt ]; then
-  if grep -rniFf tests/personal-terms.txt --exclude=personal-terms.txt --exclude-dir=.git . ; then
+  if grep -rniFf tests/personal-terms.txt --exclude=personal-terms.txt --exclude=LICENSE --exclude-dir=.git . ; then
     note "personal terms found in the repo"
   fi
 else
