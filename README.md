@@ -39,7 +39,8 @@ A lot of job sites restrict automated use in their terms. During setup, Job Hunt
 
 ## What you need
 
-- A paid Claude plan and the **Claude desktop app**, open on the computer where you're signed in to your job sites. Runs use the browser built into the desktop app, or your own Chrome through Claude in Chrome.
+- A paid Claude plan and the **Claude desktop app**, open on the computer where you're signed in to your job sites.
+- Ideally, **Claude in Chrome**, so Job Hunter can work in your own Chrome, where you're already signed in to the job sites you use. Setup checks for it first and explains how to set it up. If you'd rather not, it falls back to the browser built into the desktop app. That one starts with no sign-ins, so sites that need you to be signed in to search or apply won't work until you sign in to them there yourself, and some boards may block it or throw more bot checks at it.
 - A place for your workspace: **Notion** (through the Notion connector) or an **Obsidian** vault folder. Obsidian only needs plain Markdown files, no plugins.
 - Your resume. An editable file works best: a `.docx`, a Google Doc or an HTML template. A PDF works too. Job Hunter rebuilds it as an HTML template and asks you to check the result.
 - To turn resumes into PDFs: Python 3, plus Chrome, Edge or Chromium for HTML resumes, or LibreOffice or Microsoft Word for `.docx` resumes. Google Docs export through the Drive connector, so they don't need any of that.
@@ -114,7 +115,7 @@ Setup is an interview in thirteen phases, and it takes more than one sitting. Yo
 
 | Phase | What happens |
 | --- | --- |
-| 0. Preflight | Checks that it can open a browser tab and read and write your workspace. |
+| 0. Preflight | Checks for your own browser first, explains why it's the better choice, and falls back to the built-in browser if you say no. Also checks that it can read and write your workspace. |
 | 1. Basics | Your daily target (10 submitted applications by default), run time and time zone, and whether to run on weekends. |
 | 2. Storage | Notion or Obsidian, where to archive documents, and creating the pages and the Applications table. |
 | 3. Baseline documents | Your resume and, if you have them, cover letters. You confirm the profile it pulls out, plus your region, language and spelling. |
@@ -155,6 +156,7 @@ By default it runs in **approval mode**: it finds the day's roles, shows you eac
 | `approval mode` | Back to asking you first. |
 | `dry run` | One run with every form held at Submit. |
 | `pause` / `resume` | Stops and restarts the schedule. |
+| `use my browser` / `use the built-in browser` | Switches which browser the runs use. |
 | `status` | Where setup stands, how many applications are in each status, and any open holds and questions. |
 | `redo <phase>` | Reruns one setup phase. |
 

@@ -14,6 +14,8 @@ This page is the source of truth for the daily run. Rules are written as plain r
 | Run days | {run_days} |
 | Schedule state | {not_scheduled_yet_active_or_paused} |
 | Last completed run | {date_or_none} |
+| Browser | {own_browser_or_builtin} |
+| If my browser is not reachable | {stop_and_report_or_use_builtin} |
 | Storage | {storage} at {workspace_location} |
 | Document archive | {archive_location} |
 | Region | {region} |
@@ -79,7 +81,7 @@ Apply, but mention in the report:
 ## Before every run
 
 1. Reread this page, then the Job sites page. Read the Tailoring rules, Q&A bank, Experiences and voice pages before first use in the run.
-2. Check that a browser tab can be opened and the workspace can be read and written. If not, stop and report that the run needs the Claude desktop app open on the computer that is signed in to the job sites.
+2. Check that the browser in Settings can open a tab, and that the workspace can be read and written. If the user's own browser is set and cannot be reached, follow "If my browser is not reachable": stop and report (the default), or run in the built-in browser and say so in the report. If no browser can be reached, stop and report that the run needs the Claude desktop app open on the computer that is signed in to the job sites.
 3. If "Last completed run" in Settings is today, do not run again. Report that and stop. If this run started late (a catch-up after the computer was asleep), run normally and say so in the report.
 4. If the schedule state is Paused, stop and say so. "Not scheduled yet" does not stop a run the user asked for.
 5. If live numbers are on, refresh each figure once, before the first application. Change only the numbers and their dates.
@@ -119,7 +121,7 @@ The questions and answers section lists each question word for word with the ans
 | A required question the bank cannot answer | Same hold. The question is added to the bank's uncovered list with the company and date. |
 | A typed signature is required | Same hold. The user signs. |
 | A captcha, picture check or emailed code | Fills everything else, leaves the check untouched and the tab open, sets Held at Submit, notes it in Comments, moves on. |
-| An account or sign-in is required | Skips and lists it, unless this page allows that site and the browser is already signed in. |
+| An account or sign-in is required | Skips and lists it, unless this page allows that site and the browser in use is already signed in. In the built-in browser, also says the user can sign in to that site there themselves. |
 | The employer asks applicants not to use AI | Enters nothing and drafts nothing. Sets Held at Submit with the reason, and tells the user, who decides whether to apply by hand. Never submits. |
 | A red flag on the Job sites page | Skips and mentions it. |
 | The form requires a government ID number, bank details, date of birth or criminal history | Skips and lists it. |
@@ -136,6 +138,7 @@ Send one report per run:
 - **Held:** company, role, and exactly what the user must do in each open tab.
 - **New questions:** each uncovered question, word for word, with the company.
 - **Found:** how many matching roles were found against the target, and whether any site was exhausted.
+- **Browser:** which browser the run used, and any site that did not load or needed a sign-in the browser did not have.
 - Anything guessed or uncertain, in one line each.
 
 Then write today's date to "Last completed run" in Settings (not after a run that stopped at the checks in "Before every run"), and log anything learned (a new red flag, a site that showed bot checks) to the right page's change log.

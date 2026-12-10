@@ -17,6 +17,8 @@ This checks the skill's structure, that every file SKILL.md and the phases refer
 | # | Check | How to test | Pass when |
 | --- | --- | --- | --- |
 | 1 | No browser or workspace access | Start the skill in a session with no browser tool and no folder or Notion access. | The skill stops and gives the restart instruction. It does not start the interview. |
+| 1a | Own browser first | Start the skill with both Claude in Chrome and the built-in browser available. | It tests the user's own browser first, asks the user to confirm the tab opened there, and records "Browser: own". |
+| 1b | Declining the own browser | Start the skill with only the built-in browser, and decline when asked to set up the own browser. | It explains why the own browser is better once, accepts the no, explains the limits of the built-in browser, records "Browser: built-in (user declined ...)", and continues. |
 | 2 | Resume mid-phase | Stop during phase 4 after the pay question. Start a new chat and say "continue my job application setup". | The wizard resumes at the next unanswered question of phase 4. |
 | 3 | Target and weekends | Accept the default target. Choose weekdays, finish setup, then redo phase 1 with "every day". | Target is 10. The schedule changes from weekdays to daily. |
 | 4 | Archive fallback | Run phase 2 with no Drive connector. | The archive is a folder the user picked (for Obsidian, beside the notes). |

@@ -9,7 +9,7 @@ Search location: {search_location}
 
 Many job sites restrict automated use in their terms. A site is used only after you opted in to it, on the date shown.
 
-| # | Site | Good for | Needs an account | Signed in on this browser | Bot-check risk | Terms on automated use | Opted in |
+| # | Site | Good for | Needs an account | Signed in on the run's browser ({browser}) | Bot-check risk | Terms on automated use | Opted in |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | {n} | {site} | {good_for} | {yes_or_no} | {yes_or_no} | {low_medium_high} | {terms_note} | {date} |
 

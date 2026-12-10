@@ -36,7 +36,7 @@ Run in order. Each is resumable. After each phase, write its result to the works
 
 | Phase | File | Outcome |
 | --- | --- | --- |
-| 0 Preflight | `phases/00-preflight.md` | Browser, workspace and converter checks. Resume point found. |
+| 0 Preflight | `phases/00-preflight.md` | Browser choice (the user's own first, built-in as fallback), workspace and converter checks. Resume point found. |
 | 1 Basics | `phases/01-basics.md` | Daily target, run time, time zone, weekends. |
 | 2 Storage | `phases/02-storage.md` | Notion or Obsidian verified, archive location, pages and Applications created. |
 | 3 Baseline documents | `phases/03-baseline-docs.md` | Resume and letters stored as bases, confirmed profile, region and language. |
@@ -70,6 +70,7 @@ Phases and runs never name a storage tool. They use eight operations: read a pag
 | "auto-apply" | Write run mode Auto-apply into the playbook, log the change, and confirm what will still be held (see the playbook's Holds and stops). The first run after setup is still a dry run. |
 | "approval mode" | Write run mode Approval into the playbook and log the change. |
 | "pause" / "resume" | Pause or resume the scheduled tasks (`reference/scheduled-task-prompts.md`), record it in the playbook's Settings, and log the change. |
+| "use my browser" / "use the built-in browser" | Rerun the browser test in `phases/00-preflight.md` for that browser, record the choice in Setup state and the playbook Settings, update the Job sites page, and log the change. |
 | "dry run" | Run the playbook once with every form held at Submit. Do not change the stored run mode. |
 | "redo <phase>" | Rerun that phase. |
 | "status" | Read Setup state and the Applications records and summarize: setup progress, mode, counts by status, open holds and open questions. |
