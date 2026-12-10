@@ -160,15 +160,18 @@ The manual acceptance checks are in [`tests/checklist.md`](tests/checklist.md). 
 
 ## Releasing
 
-Pushing a version tag publishes a GitHub release with the skill ZIP attached, through the workflow in `.github/workflows/release.yml`:
+Creating a version tag such as `v1.0.0` runs the workflow in `.github/workflows/release.yml`, which builds the skill ZIP and attaches it to the release. There are two ways to do it:
 
-```bash
-git tag v1.0.0
-```
+- On the GitHub website: open the Releases page, draft a new release, type a new tag such as `v1.0.0`, and publish. The ZIP is attached a minute or so later.
+- From a clone: push the tag, and the workflow creates the release.
 
-```bash
-git push origin v1.0.0
-```
+  ```bash
+  git tag v1.0.0
+  ```
+
+  ```bash
+  git push origin v1.0.0
+  ```
 
 ## Contributing
 
