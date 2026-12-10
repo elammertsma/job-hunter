@@ -40,6 +40,24 @@ Scheduled runs only start while the computer is awake and the desktop app is ope
 
 ## Install
 
+### From this repo, as a plugin (easiest)
+
+Point Claude at this repo and it installs the skill and can pick up updates. No download needed.
+
+In the Claude app (web or desktop): open Customize, then Plugins, choose Add, then Add marketplace, and enter `elammertsma/job-hunter`. Install the `job-hunter` plugin from it. Use "Check for updates" there to get new versions.
+
+In Claude Code:
+
+```text
+/plugin install job-hunter --marketplace elammertsma/job-hunter
+```
+
+To update later in Claude Code, run `/plugin marketplace update job-hunter`, or turn on auto-update for the marketplace in `/plugin`.
+
+Then say `Set up my job applications`, or in Claude Code run `/job-hunter:job-hunter`.
+
+Fork the repo only if you want to change the skill. A fork gets updates only when you pull them in.
+
 ### As an uploaded skill
 
 1. Download `job-hunter.zip` from the latest release on this repo's [Releases page](https://github.com/elammertsma/job-hunter/releases). Or build it yourself:
@@ -134,6 +152,7 @@ A run holds or skips, and tells you, when it meets a consent box, a required que
 ```
 README.md
 LICENSE
+.claude-plugin/              plugin and marketplace manifests, for installing from the repo
 package.sh                   builds dist/job-hunter.zip
 .github/workflows/release.yml   publishes a release with the ZIP when a version tag is pushed
 skill/
