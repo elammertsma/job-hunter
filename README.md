@@ -25,7 +25,7 @@ For now it stops at the application. Interview prep and everything after that ar
 
 ## What it won't do
 
-I built these rules in on purpose, and you can't switch them off. The full list is in [`skill/reference/hard-rules.md`](skill/reference/hard-rules.md).
+I built these rules in on purpose, and you can't switch them off through chat (but some of them you can by editing the skill while others Claude will also outright refuse). The full list is in [`skill/reference/hard-rules.md`](skill/reference/hard-rules.md).
 
 - It never makes up or inflates anything: experience, titles, dates, numbers, skills or stories. When it's missing a fact, it asks you.
 - It never types a password, creates an account, solves a captcha or signs anything for you.
