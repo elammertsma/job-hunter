@@ -23,7 +23,13 @@ This page covers job applications and cover letters only. It does not cover soci
 - Language and spelling variant: {language}, {spelling_variant}
 - Contractions: {yes_or_no}
 - Banned words {first_name} named: {banned_words}
-- Greetings and sign-offs: {greetings_and_signoffs}
+- Greeting when the reader's name is known: {greeting_named}
+- Greeting when it is not: {greeting_unnamed}
+- Sign-off: {signoff}
+- "I" or "we" for results: {i_or_we_rule}
+- Numbers: {number_style}
+- Never mention: {never_mention}
+- Mention when relevant: {always_mention}
 - Humor in applications: {humor_rule}
 - Confidence: {confidence_rule}
 
@@ -90,6 +96,6 @@ Lines and short samples from {first_name}, typos fixed.
 | --- | --- | --- |
 | {draft} | {rewrite} | {rule} |
 
-## Change log
+## What was learned
 
-What was learned, when, and from which correction. Full entries are in this page's change log.
+Each rule learned from a correction, with its date, is recorded in this page's change log.

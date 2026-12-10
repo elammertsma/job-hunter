@@ -12,7 +12,8 @@ This page is the source of truth for the daily run. Rules are written as plain r
 | Daily target (submitted applications) | {daily_target} |
 | Run time and time zone | {run_time} {time_zone} |
 | Run days | {run_days} |
-| Schedule state | {active_or_paused} |
+| Schedule state | {not_scheduled_yet_active_or_paused} |
+| Last completed run | {date_or_none} |
 | Storage | {storage} at {workspace_location} |
 | Document archive | {archive_location} |
 | Region | {region} |
@@ -29,7 +30,7 @@ Mode: **{run_mode}**
 
 - **Approval.** After Step 1 the run records each role as Found and presents the list, with one line on fit for each. It waits. The user approves all, some or none, and Step 2 runs for the approved roles. Roles not approved are set to Skipped with the reason "not approved".
 - **Auto-apply.** The run goes straight from Step 1 to Step 2. Everything under Holds and stops still applies.
-- **Dry run.** While "Dry runs still required" is above 0, or when the user asks for a dry run, every form is filled and held at Submit, whatever the mode. A completed dry run lowers the count by one.
+- **Dry run.** While "Dry runs still required" is above 0, or when the user asks for a dry run, every form is filled and held at Submit, whatever the mode. In Approval mode a dry run still presents the Found list and waits for a yes before filling forms. The count is set to 1 at setup and is lowered by one when the user has reviewed a dry run and accepted its output.
 
 ## Fit criteria
 
@@ -79,8 +80,8 @@ Apply, but mention in the report:
 
 1. Reread this page, then the Job sites page. Read the Tailoring rules, Q&A bank, Experiences and voice pages before first use in the run.
 2. Check that a browser tab can be opened and the workspace can be read and written. If not, stop and report that the run needs the Claude desktop app open on the computer that is signed in to the job sites.
-3. If a run already completed today, do not run again. Report that and stop. If this run started late (a catch-up after the computer was asleep), run normally and say so in the report.
-4. If the schedule state is Paused, stop and say so.
+3. If "Last completed run" in Settings is today, do not run again. Report that and stop. If this run started late (a catch-up after the computer was asleep), run normally and say so in the report.
+4. If the schedule state is Paused, stop and say so. "Not scheduled yet" does not stop a run the user asked for.
 5. If live numbers are on, refresh each figure once, before the first application. Change only the numbers and their dates.
 6. Review open items: applications with status Held at Submit or Found from earlier runs, and uncovered questions the user has since answered. Finish what can be finished. These count toward today's target.
 
@@ -90,8 +91,9 @@ Apply, but mention in the report:
 2. For each candidate, open the company's own posting and record its address. If the company's own site does not show a role the board lists as open, treat it as a red flag.
 3. Dedupe by company and role title, wherever the role was found. Skip only the same job applied to within the dedupe window.
 4. Read the full posting before listing a role. Check it against the fit criteria. Drop roles that exclude the user's location, and list them as skipped with the reason.
-5. Check the form's required fields against the Q&A bank. Note any question the bank cannot answer.
-6. Stop when the target is reached. Go below the target only when every site is exhausted, and say so in the report.
+5. Open the application form and look it over before any tailoring. A sign-in wall, a red flag, or a required field for a government ID number, bank details, date of birth or criminal history means skip. A notice asking applicants not to use AI means hold with nothing entered or drafted. Check the required fields against the Q&A bank and note any question the bank cannot answer.
+6. Every role skipped in this step gets an application record with status Skipped and the reason in Comments, so later runs do not find it again, and a line in the report.
+7. Stop when the target is reached. Go below the target only when every site is exhausted, and say so in the report.
 
 In Approval mode: create a record with status Found for each role, present the list and wait.
 
@@ -101,7 +103,7 @@ For each role:
 
 1. Create the application record (or update the Found record) with status Ready to Apply, and save the job description snapshot: the posting address, the date copied, then the full posting text word for word with its headings.
 2. Tailor the resume and cover letter where the form takes them, following the Tailoring rules page. Run the voice page's drafting procedure on the letter and on every tailored answer. Archive the PDFs and attach them to the record.
-3. Fill the form from the Q&A bank. Tailor only the slots marked `[Tailor: ...]`. Give pay as the preferred figure. Decline every voluntary self-identification question unless the bank holds the user's own answer.
+3. Fill the form from the Q&A bank. Tailor only the slots marked `[Tailor: ...]`. Give pay as the preferred figure. For every voluntary self-identification question, choose the form's decline option where one exists and otherwise leave it empty, unless the bank holds the user's own answer. For "why this company" questions, draft from the user's raw material in the bank plus facts from the company's own site. If the raw material is `to fill in`, treat the question as uncovered.
 4. Check for a hold or stop (below). If none applies and this is not a dry run: submit, check that the confirmation page appeared, set status to Applied with today's date, and append the questions and answers.
 5. If held: set status to Held at Submit, append the questions and answers so far, and leave the tab open.
 6. Rotate between sites, so several applications never go through one board in a row.
@@ -116,9 +118,9 @@ The questions and answers section lists each question word for word with the ans
 | A consent, terms, privacy or attestation box | Fills everything else, holds at Submit, lists the box in the report. |
 | A required question the bank cannot answer | Same hold. The question is added to the bank's uncovered list with the company and date. |
 | A typed signature is required | Same hold. The user signs. |
-| A captcha, picture check or emailed code | Leaves the tab open, notes it in Comments, moves on. |
+| A captcha, picture check or emailed code | Fills everything else, leaves the check untouched and the tab open, sets Held at Submit, notes it in Comments, moves on. |
 | An account or sign-in is required | Skips and lists it, unless this page allows that site and the browser is already signed in. |
-| The employer asks applicants not to use AI | Holds and tells the user. Never submits. |
+| The employer asks applicants not to use AI | Enters nothing and drafts nothing. Sets Held at Submit with the reason, and tells the user, who decides whether to apply by hand. Never submits. |
 | A red flag on the Job sites page | Skips and mentions it. |
 | The form requires a government ID number, bank details, date of birth or criminal history | Skips and lists it. |
 | Anything on the form is unclear or would need a guess about the user | Holds and asks. |
@@ -136,7 +138,7 @@ Send one report per run:
 - **Found:** how many matching roles were found against the target, and whether any site was exhausted.
 - Anything guessed or uncertain, in one line each.
 
-Then log anything learned (a new red flag, a site that showed bot checks) to the right page's change log.
+Then write today's date to "Last completed run" in Settings (not after a run that stopped at the checks in "Before every run"), and log anything learned (a new red flag, a site that showed bot checks) to the right page's change log.
 
 ## Answering a missing question
 

@@ -25,6 +25,8 @@ Tailoring needs an editable source. The user's choices on the Tailoring rules pa
 - Bases carry a version number and no company name, for example `<Full name> - Resume base v1.0.docx`. A new base gets a higher number and is used from then on.
 - Tailored files are named `<Full name> - Resume - <Company> <Role>.pdf` and `<Full name> - Cover Letter - <Company> <Role>.pdf`.
 - After rendering, check the page count against the base, and look at the rendered pages. Nothing cut off, nothing crowded. If the tailored copy runs over, shorten wording within the allowed changes. Do not shrink fonts or margins.
+- Keep the tailored editable copy (HTML or .docx) with the application: in Obsidian in the application folder's `Working files`, otherwise in the archive beside the PDF.
+- In an HTML copy, set `<title>` to `<Full name> - Resume` (or `- Cover Letter`). The title becomes the PDF's document title, which the employer can see.
 - Before attaching, compare every number, date, title and employer in the tailored file with the base. They must match exactly.
 
 ## Rendering
@@ -63,6 +65,7 @@ Note the two rules about posting language, which work together: on the resume, a
 
 - Write the letter fresh for each role from the Q&A bank, Experiences and the voice page. A cover letter base supplies the layout and the user's sound, not sentences to reuse blindly.
 - Layout comes from the cover letter base if there is one. Otherwise use a plain letter layout that matches the resume's fonts.
+- Write the letter in a format the render script takes: HTML, or .docx when the bases are .docx (a Google Doc when the bases are Google Docs). Then render and check it like the resume: one page.
 - Where a form has a text box in place of an upload, paste the letter as plain text.
 
 ## Optional: live numbers

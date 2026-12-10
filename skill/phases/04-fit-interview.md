@@ -18,7 +18,7 @@ End with: "Anything about fit I have not asked?"
 ## Write
 
 - Playbook, Fit criteria section: every answer, as plain rules.
-- Applications: the Position select options, one per target title, plus "Other".
+- Applications: the Position select options, one per target title, plus "Other". In Notion these are the select's options. In Obsidian the allowed options are the titles listed under Target titles on the playbook.
 - Q&A bank: seed Logistics and eligibility with location, work setup, relocation, travel, work authorization and pay.
 - Anything not answered: `to fill in`. Pay floor and work authorization are needed before the first real run. List them as open items in Setup state if blank.
 - Change log entries, Setup state.

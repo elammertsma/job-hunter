@@ -7,8 +7,8 @@
 
 | Document | Version | Source type | Pages | Location |
 | --- | --- | --- | --- | --- |
-| Resume base | {version} | {docx_gdoc_html} | {pages} | {location} |
-| Cover letter base | {version} | {source_type} | {pages} | {location} |
+| Resume base | {resume_version} | {resume_source_type} | {resume_pages} | {resume_location} |
+| Cover letter base | {letter_version} | {letter_source_type} | {letter_pages} | {letter_location} |
 
 - Base files are never edited or overwritten.
 - Tailoring always works on a copy of the current base, never on an earlier tailored copy.

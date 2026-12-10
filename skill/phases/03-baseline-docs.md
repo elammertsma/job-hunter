@@ -45,7 +45,7 @@ Propose from the resume, then confirm:
 ## 5. Write
 
 - Base documents stored (Obsidian: `Base documents/`. Notion: the archive, linked from the Tailoring rules page).
-- Profile: written to the top of the Application Q&A bank ("Contact, links and identity") and used to seed Experiences in phase 9.
+- Profile: contact details go in the Application Q&A bank's "Contact, links and identity" section. Roles, bullets, education, certifications, languages, skills and tools go in its "Profile from base documents" section. Both seed Experiences in phase 9.
 - Tailoring rules page: base names, versions, source type and page count of each base.
 - Playbook Settings: region, language, spelling variant.
 - Setup state updated. If the source was PDF only, add the open item "confirm the rebuilt resume template after the test render".

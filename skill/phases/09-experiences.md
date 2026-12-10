@@ -1,6 +1,6 @@
 # Phase 9: Experiences
 
-Goal: a table of projects the run can draw on for proof points. Columns: Project, Type, Goal, Situation, Action, Result, Source.
+Goal: a table of projects the run can draw on for proof points. Columns: Project, Type, Goal, Situation, Action, Result, On resume, Source.
 
 ## 1. Seed
 

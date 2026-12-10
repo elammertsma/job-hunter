@@ -24,6 +24,15 @@ How to read this page:
 | Website or portfolio | {website} | {source} |
 | Pronouns (only if the user chose to give them) | {pronouns} | {source} |
 
+### Profile from base documents
+
+Exactly as the documents state it. Each item names its source document.
+
+- Roles (title, employer, dates, bullets with their numbers): {roles}
+- Education and certifications: {education}
+- Languages: {languages}
+- Skills and tools: {skills}
+
 ## 2. Logistics and eligibility
 
 | Question | Answer | Variants | Source |

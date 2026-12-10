@@ -2,7 +2,7 @@
 
 Goal: a page titled "<First name>'s voice" that covers job applications and cover letters only. It does not cover social posts, blogs or general email. Use `interviews/voice-interview.md`, `interviews/writing-prompts.md`, `templates/voice.md` and `reference/ai-tells.md`.
 
-Use the first name the user confirmed in phase 3. Rename the placeholder "Voice" page.
+Use the first name the user confirmed in phase 3. Rename the placeholder "Voice" page and its change log to match.
 
 ## Step 1. Samples
 

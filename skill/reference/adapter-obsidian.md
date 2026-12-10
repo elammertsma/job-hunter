@@ -24,6 +24,7 @@ Job applications/
       <Company> - <Role>.md      front matter plus the two body sections
       <Full name> - Resume - <Company> <Role>.pdf
       <Full name> - Cover Letter - <Company> <Role>.pdf
+      Working files/             the tailored editable copies (HTML or .docx) the PDFs were rendered from
   Base documents/                resume and cover letter bases, never edited
 ```
 
@@ -52,11 +53,11 @@ Keys match the Applications schema in `phases/02-storage.md` exactly, including 
 - Dates are `YYYY-MM-DD`, unquoted. An empty date is left empty.
 - `Salary given` is a bare number.
 - `Documents` is a YAML list.
-- `Status`, `Position`, `Work setup` and `Applied via` hold exactly one of the allowed options.
+- `Status`, `Position`, `Work setup` and `Applied via` hold exactly one of the allowed options. The options for `Position` are the target titles on the playbook, plus "Other".
 
 ## Table view (Obsidian Bases)
 
-Create `Applications/Applications.base`. Bases is a core Obsidian feature. The file is YAML. Check the current format in Obsidian's help (Bases syntax) before writing it, since the format is still changing, and adjust if it differs from this:
+Create `Applications/Applications.base`. Bases is a core Obsidian feature. The file is YAML. If this session can reach the web, check the current format in Obsidian's help (Bases syntax) before writing it, since the format is still changing, and adjust if it differs from this. If it cannot, write it as given:
 
 ```yaml
 filters:
