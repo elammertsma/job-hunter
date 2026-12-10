@@ -1,0 +1,4 @@
+dist/
+__pycache__/
+tests/personal-terms.txt
+.DS_Store

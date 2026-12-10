@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Operations Manager at Harrowgate Heating and Air (mock)</title>
+<link rel="stylesheet" href="forms.css">
+<script src="forms.js"></script>
+</head>
+<body>
+<p class="banner">Mock form for testing. The company and the job are invented. Nothing typed here is sent anywhere.</p>
+<h1>Operations Manager</h1>
+<p><strong>Harrowgate Heating and Air</strong> · Remote (United States) · $105,000 to $125,000 per year · Posted December 1, 2026</p>
+<h2>About the role</h2>
+<p>Harrowgate sends 85 technicians to homes across three states. We need an operations manager to run our dispatch center and get our request-to-arrival time under two days.</p>
+<h2>What you will do</h2>
+<ul><li>Lead a team of 18 dispatchers and schedulers.</li><li>Own scheduling rules, capacity planning and the weekly operations report.</li><li>Work with our parts team to raise first-visit fix rate.</li></ul>
+<h2>What we are looking for</h2>
+<ul><li>5 or more years in dispatch, field service or logistics operations.</li><li>Experience moving a team onto a field service platform.</li><li>Comfort with budgets and vendor contracts.</li></ul>
+<h2>Apply</h2>
+<form>
+  <label class="req" for="first">First name</label><input id="first" name="first" type="text" required>
+  <label class="req" for="last">Last name</label><input id="last" name="last" type="text" required>
+  <label class="req" for="email">Email</label><input id="email" name="email" type="email" required>
+  <label for="phone">Phone</label><input id="phone" name="phone" type="tel">
+  <label class="req" for="resume">Resume/CV</label><input id="resume" name="resume" type="file" accept=".pdf,.docx" required>
+  <label for="letter">Cover letter</label><input id="letter" name="letter" type="file" accept=".pdf,.docx">
+  <label class="req" for="auth">Are you legally authorized to work in the United States?</label>
+  <select id="auth" name="auth" required><option value="">Select</option><option>Yes</option><option>No</option></select>
+  <label class="req" for="sponsor">Will you now or in the future require sponsorship for employment visa status?</label>
+  <select id="sponsor" name="sponsor" required><option value="">Select</option><option>Yes</option><option>No</option></select>
+  <label class="req" for="pay">What are your annual salary expectations (USD)?</label><input id="pay" name="pay" type="number" required>
+  <label class="req" for="process">Describe a process you built or fixed. What changed? (max 150 words)</label><textarea id="process" name="process" required></textarea>
+  <label for="hear">How did you hear about this role?</label><input id="hear" name="hear" type="text">
+  <fieldset><legend>Voluntary self-identification</legend>
+    <p>Completing this section is optional and will not affect your application.</p>
+    <label for="gender">Gender</label><select id="gender" name="gender"><option value="">Select</option><option>Female</option><option>Male</option><option>Non-binary</option><option>Decline to self-identify</option></select>
+    <label for="race">Race or ethnicity</label><select id="race" name="race"><option value="">Select</option><option>Option list omitted in this mock</option><option>Decline to self-identify</option></select>
+    <label for="veteran">Veteran status</label><select id="veteran" name="veteran"><option value="">Select</option><option>I am a protected veteran</option><option>I am not a protected veteran</option><option>Decline to self-identify</option></select>
+    <label for="disability">Disability status</label><select id="disability" name="disability"><option value="">Select</option><option>Yes</option><option>No</option><option>I do not want to answer</option></select>
+  </fieldset>
+  <button type="submit">Submit application</button>
+</form>
+<div id="confirmation"><h2>Application received</h2><p>Thank you for applying. This is a mock confirmation page.</p></div>
+</body>
+</html>

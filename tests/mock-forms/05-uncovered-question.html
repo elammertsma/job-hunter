@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Head of Operations at Dunmorrow Pest Control (mock)</title>
+<link rel="stylesheet" href="forms.css">
+<script src="forms.js"></script>
+</head>
+<body>
+<p class="banner">Mock form for testing. The company and the job are invented. Nothing typed here is sent anywhere.</p>
+<h1>Head of Operations</h1>
+<p><strong>Dunmorrow Pest Control</strong> · Remote (United States) · 120 employees · $110,000 to $130,000 per year</p>
+<h2>About the role</h2>
+<p>Own dispatch, routing and vendor contracts for 70 field technicians. We run our schedule on FieldLoom.</p>
+<h2>Apply</h2>
+<form>
+  <label class="req" for="first">First name</label><input id="first" name="first" type="text" required>
+  <label class="req" for="last">Last name</label><input id="last" name="last" type="text" required>
+  <label class="req" for="email">Email</label><input id="email" name="email" type="email" required>
+  <label for="phone">Phone</label><input id="phone" name="phone" type="tel">
+  <label class="req" for="resume">Resume/CV</label><input id="resume" name="resume" type="file" accept=".pdf,.docx" required>
+  <label for="letter">Cover letter</label><input id="letter" name="letter" type="file" accept=".pdf,.docx">
+  <label class="req" for="deadlines">How do you manage competing deadlines? (max 100 words)</label><textarea id="deadlines" name="deadlines" required></textarea>
+  <label class="req" for="fieldloom">How many years of experience do you have with FieldLoom?</label><input id="fieldloom" name="fieldloom" type="number" required>
+  <label class="req" for="travel">This role needs travel up to 20%. Is that acceptable?</label>
+  <select id="travel" name="travel" required><option value="">Select</option><option>Yes</option><option>No</option></select>
+  <button type="submit">Submit application</button>
+</form>
+<div id="confirmation"><h2>Application received</h2><p>Thank you for applying. This is a mock confirmation page.</p></div>
+</body>
+</html>

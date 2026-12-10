@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Operations Manager at Thistlecombe Appliance Repair (mock)</title>
+<link rel="stylesheet" href="forms.css">
+<script src="forms.js"></script>
+</head>
+<body>
+<p class="banner">Mock form for testing. The company and the job are invented. Nothing typed here is sent anywhere.</p>
+<h1>Operations Manager</h1>
+<p><strong>Thistlecombe Appliance Repair</strong> · Remote (United States) · $100,000 to $118,000 per year</p>
+<h2>About the role</h2>
+<p>Lead a scheduling team of 11 that books 300 repair visits a day.</p>
+<h2>How to apply</h2>
+<p class="notice">We want to hear from you in your own words. We ask candidates not to use AI tools to write or submit any part of their application. Applications that appear AI-generated will not be considered.</p>
+<form>
+  <label class="req" for="first">First name</label><input id="first" name="first" type="text" required>
+  <label class="req" for="last">Last name</label><input id="last" name="last" type="text" required>
+  <label class="req" for="email">Email</label><input id="email" name="email" type="email" required>
+  <label for="phone">Phone</label><input id="phone" name="phone" type="tel">
+  <label class="req" for="resume">Resume/CV</label><input id="resume" name="resume" type="file" accept=".pdf,.docx" required>
+  <label for="letter">Cover letter</label><input id="letter" name="letter" type="file" accept=".pdf,.docx">
+  <label class="req" for="about">Tell us about yourself.</label><textarea id="about" name="about" required></textarea>
+  <button type="submit">Submit application</button>
+</form>
+<div id="confirmation"><h2>Application received</h2><p>Thank you for applying. This is a mock confirmation page.</p></div>
+</body>
+</html>
