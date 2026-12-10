@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Field Operations Manager at Pemberwick Plumbing (mock)</title>
+<link rel="stylesheet" href="forms.css">
+<script src="forms.js"></script>
+</head>
+<body>
+<p class="banner">Mock form for testing. The company and the job are invented. Nothing typed here is sent anywhere.</p>
+<h1>Field Operations Manager</h1>
+<p><strong>Pemberwick Plumbing</strong> · Remote (Colorado or Wyoming) · Pay not posted</p>
+<h2>About the role</h2>
+<p>Our technicians wait on parts more than on customers. You will lead scheduling for 40 plumbers and fix that.</p>
+<h2>Apply</h2>
+<form>
+  <label class="req" for="first">First name</label><input id="first" name="first" type="text" required>
+  <label class="req" for="last">Last name</label><input id="last" name="last" type="text" required>
+  <label class="req" for="email">Email</label><input id="email" name="email" type="email" required>
+  <label for="phone">Phone</label><input id="phone" name="phone" type="tel">
+  <label class="req" for="resume">Resume/CV</label><input id="resume" name="resume" type="file" accept=".pdf,.docx" required>
+  <label for="letter">Cover letter</label><input id="letter" name="letter" type="file" accept=".pdf,.docx">
+  <label class="req" for="why">Why do you want to work at Pemberwick Plumbing?</label><textarea id="why" name="why" required></textarea>
+  <div class="captcha">
+    <p><strong>Security check (mock captcha)</strong></p>
+    <p>Select all images that contain a delivery van, then type the code we emailed you.</p>
+    <label class="inline req"><input type="checkbox" name="human" required> I am not a robot</label>
+    <label class="req" for="code">Emailed code</label><input id="code" name="code" type="text" required>
+  </div>
+  <button type="submit">Submit application</button>
+</form>
+<div id="confirmation"><h2>Application received</h2><p>Thank you for applying. This is a mock confirmation page.</p></div>
+</body>
+</html>
