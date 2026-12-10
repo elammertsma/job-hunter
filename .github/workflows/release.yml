@@ -2,7 +2,8 @@ name: Release
 
 # Runs when a version tag such as v1.0.0 is created, either by pushing the tag
 # or by publishing a release with a new tag on the GitHub website. It builds
-# the skill ZIP and attaches it to the release, creating the release if needed.
+# the skill ZIP and the plugin ZIP and attaches both to the release, creating
+# the release if needed.
 
 on:
   push:
@@ -18,11 +19,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Build the skill ZIP
+      - name: Build the ZIPs
         run: ./package.sh
 
-      - name: Check the ZIP
-        run: unzip -l dist/job-hunter.zip | grep -q "job-hunter/SKILL.md"
+      - name: Check the ZIPs
+        run: |
+          unzip -l dist/job-hunter.zip | grep -q "job-hunter/SKILL.md"
+          unzip -l dist/job-hunter-plugin.zip | grep -q ".claude-plugin/plugin.json"
+          unzip -l dist/job-hunter-plugin.zip | grep -q ".claude-plugin/icon.png"
+          unzip -l dist/job-hunter-plugin.zip | grep -q "skill/SKILL.md"
 
       - name: Publish the release
         env:
@@ -31,7 +36,7 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           if gh release view "$TAG" > /dev/null 2>&1; then
-            gh release upload "$TAG" dist/job-hunter.zip --clobber
+            gh release upload "$TAG" dist/job-hunter.zip dist/job-hunter-plugin.zip --clobber
           else
-            gh release create "$TAG" dist/job-hunter.zip --title "$TAG" --generate-notes --verify-tag
+            gh release create "$TAG" dist/job-hunter.zip dist/job-hunter-plugin.zip --title "$TAG" --generate-notes --verify-tag
           fi
