@@ -1,8 +1,14 @@
 {
   "name": "job-hunter",
   "description": "Interviews you, builds a job application workspace in Notion or Obsidian, then finds roles, tailors your documents and fills application forms in your own browser.",
+  "author": {
+    "name": "elammertsma",
+    "url": "https://github.com/elammertsma"
+  },
   "homepage": "https://github.com/elammertsma/job-hunter",
   "repository": "https://github.com/elammertsma/job-hunter",
   "license": "MIT",
-  "skills": ["./skill"]
+  "skills": [
+    "./skill"
+  ]
 }
