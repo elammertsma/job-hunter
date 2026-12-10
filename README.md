@@ -1,6 +1,5 @@
 # Job Hunter
-
-The self-teaching job-hunting skill for Claude
+*The self-teaching job-hunting skill for Claude*
 
 Job candidates pour hours into crafting and perfecting individual job applications or hopelessly spam their resumes across hundreds of job posts in the hopes of getting a single interview. Meanwhile, the hiring side has been increasingly adopting AI to filter candidates without a human ever seeing their work.
 
