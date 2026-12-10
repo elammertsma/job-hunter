@@ -42,7 +42,7 @@ Scheduled runs only start while the computer is awake and the desktop app is ope
 
 ### As an uploaded skill
 
-1. Build the ZIP (or download it from this repo's Releases page once a release is published):
+1. Download `job-hunter.zip` from the latest release on this repo's [Releases page](https://github.com/elammertsma/job-hunter/releases). Or build it yourself:
 
    ```bash
    ./package.sh
@@ -135,6 +135,7 @@ A run holds or skips, and tells you, when it meets a consent box, a required que
 README.md
 LICENSE
 package.sh                   builds dist/job-hunter.zip
+.github/workflows/release.yml   publishes a release with the ZIP when a version tag is pushed
 skill/
   SKILL.md                   entry point: preflight, phase router, commands
   phases/                    the thirteen setup phases, loaded one at a time
@@ -156,6 +157,18 @@ bash tests/check_repo.sh
 ```
 
 The manual acceptance checks are in [`tests/checklist.md`](tests/checklist.md). Testing never submits a real application. The invented persona is entered only into the mock forms in `tests/mock-forms/`. Real employer forms should be tested only by a real user with their own data, as a dry run.
+
+## Releasing
+
+Pushing a version tag publishes a GitHub release with the skill ZIP attached, through the workflow in `.github/workflows/release.yml`:
+
+```bash
+git tag v1.0.0
+```
+
+```bash
+git push origin v1.0.0
+```
 
 ## Contributing
 
