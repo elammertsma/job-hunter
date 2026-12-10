@@ -1,0 +1,12 @@
+{
+  "name": "job-hunter",
+  "owner": { "name": "elammertsma" },
+  "description": "A skill that sets up and runs a daily job application system.",
+  "plugins": [
+    {
+      "name": "job-hunter",
+      "source": "./",
+      "description": "Interviews you, builds a job application workspace in Notion or Obsidian, then finds roles, tailors your documents and fills application forms in your own browser."
+    }
+  ]
+}
