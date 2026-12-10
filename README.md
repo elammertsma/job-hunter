@@ -4,7 +4,9 @@ The self-teaching job-hunting skill for Claude
 
 Job candidates pour hours into crafting and perfecting individual job applications or hopelessly spam their resumes across hundreds of job posts in the hopes of getting a single interview. Meanwhile, the hiring side has been increasingly adopting AI to filter candidates without a human ever seeing their work.
 
-Job Hunter flips the script and takes the grunt work out of applications by learning about you, your principles and your work history, filling out all the details unassisted and then having you answer open questions once so that it can fill in every application with high-quality answers you would give, yourself, rooted in your experience without making anything up.
+Job Hunter flips the script and takes the grunt work out of applications by learning about you, your principles and your work history, filling out all the details unassisted and then having you answer open questions once so that it can fill in every application with high-quality answers you would give yourself, rooted in your experience without making anything up.
+
+It starts with the training wheels on so you can test it, see how it works, teach it more about you and, when you trust it, let Job Hunter start tailoring cover letters and smashing through job boards on your behalf.
 
 Honest applications, automagically submitted.
 
