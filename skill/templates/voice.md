@@ -1,6 +1,6 @@
 # {first_name}'s voice
 
-> The run rereads this page before using it.
+> Each run reads this page fresh before using it.
 > Your edits win. If you change a rule here, the next run follows it.
 
 This page covers job applications and cover letters only. It does not cover social posts, blogs or general email.
@@ -73,7 +73,7 @@ Additions from {first_name}: {additions}
 
 ## Drafting procedure
 
-1. Reread this page.
+1. Have this page in front of you. Read it if it isn't in this run's conversation yet.
 2. Take facts only from {first_name}'s records. Where a needed detail is missing, insert a [bracketed placeholder] and ask.
 3. Draft in {first_name}'s voice.
 4. Run a tells pass against the list above.

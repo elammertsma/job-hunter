@@ -136,7 +136,7 @@ You can redo any phase by name, for example `redo the voice interview`.
 
 ## Your workspace
 
-The pages in your workspace are the source of truth. Job Hunter only creates them. Every run rereads them, and when you edit a page, your edit wins over anything in the skill.
+The pages in your workspace are the source of truth. Job Hunter only creates them. Every run reads them fresh, and when you edit a page, your edit wins over anything in the skill.
 
 | Page | What's on it |
 | --- | --- |

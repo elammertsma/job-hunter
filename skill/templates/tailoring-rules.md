@@ -1,6 +1,6 @@
 # Tailoring rules
 
-> The run rereads this page before using it.
+> Each run reads this page fresh before using it.
 > Your edits win. If you change a rule here, the next run follows it.
 
 ## Base documents
@@ -62,7 +62,7 @@
 
 ## Checks before attaching
 
-- Reread the voice page and check every line of the letter and of each tailored answer against it.
+- Check every line of the letter and of each tailored answer against the voice page (read it first if it isn't in this run's conversation yet).
 - After rendering, the page count matches the base, and the rendered pages are looked at: nothing cut off, nothing crowded.
 - Every number in the tailored files matches the base documents.
 

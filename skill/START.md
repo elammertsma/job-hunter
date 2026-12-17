@@ -78,7 +78,7 @@ scripts/render_pdf.py
 
 ## 3. Run the skill
 
-Follow `SKILL.md` as if it were installed. Wherever it names a file, use your copy from step 2, or fetch it again from the same tag.
+Follow `SKILL.md` as if it were installed. Wherever it names a file, use your copy from step 2. Fetch it again from the same tag only if it's no longer in this conversation.
 
 Two things differ from an installed skill:
 

@@ -1,6 +1,6 @@
 # Job sites
 
-> The run rereads this page before using it.
+> Each run reads this page fresh before using it.
 > Your edits win. If you change a rule here, the next run follows it.
 
 Search location: {search_location}
