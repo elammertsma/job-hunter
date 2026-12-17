@@ -16,6 +16,8 @@ This page is the source of truth for the daily run. Rules are written as plain r
 | Last completed run | {date_or_none} |
 | Browser | {own_browser_or_builtin} |
 | If my browser is not reachable | {stop_and_report_or_use_builtin} |
+| Reading job postings | {reader_model} |
+| Tailoring and writing | {writer_model} |
 | Storage | {storage} at {workspace_location} |
 | Document archive | {archive_location} |
 | Region | {region} |
@@ -89,6 +91,8 @@ Apply, but mention in the report:
 
 ## Step 1. Find the roles
 
+Follow `reference/models.md`: where this session can start subagents with a chosen model, reader subagents on the "Reading job postings" model do items 1 to 5 and return their results, and this session checks them and does items 6 and 7. Otherwise this session does every item.
+
 1. Search the sites in the order on the Job sites page. Use each site's own filters for location, pay, title and remote before reading results.
 2. For each candidate, open the company's own posting and record its address. If the company's own site does not show a role the board lists as open, treat it as a red flag.
 3. Dedupe by company and role title, wherever the role was found. Skip only the same job applied to within the dedupe window.
@@ -104,7 +108,7 @@ In Approval mode: create a record with status Found for each role, present the l
 For each role:
 
 1. Create the application record (or update the Found record) with status Ready to Apply, and save the job description snapshot: the posting address, the date copied, then the full posting text word for word with its headings.
-2. Tailor the resume and cover letter where the form takes them, following the Tailoring rules page. Run the voice page's drafting procedure on the letter and on every tailored answer. Archive the PDFs and attach them to the record.
+2. Tailor the resume and cover letter where the form takes them, following the Tailoring rules page, on the "Tailoring and writing" model (see `reference/models.md`). Run the voice page's drafting procedure on the letter and on every tailored answer. Archive the PDFs and attach them to the record.
 3. Fill the form from the Q&A bank. Tailor only the slots marked `[Tailor: ...]`. Give pay as the preferred figure. For every voluntary self-identification question, choose the form's decline option where one exists and otherwise leave it empty, unless the bank holds the user's own answer. For "why this company" questions, draft from the user's raw material in the bank plus facts from the company's own site. If the raw material is `to fill in`, treat the question as uncovered.
 4. Check for a hold or stop (below). If none applies and this is not a dry run: submit, check that the confirmation page appeared, set status to Applied with today's date, and append the questions and answers.
 5. If held: set status to Held at Submit, append the questions and answers so far, and leave the tab open.
@@ -138,6 +142,7 @@ Send one report per run:
 - **Held:** company, role, and exactly what the user must do in each open tab.
 - **New questions:** each uncovered question, word for word, with the company.
 - **Found:** how many matching roles were found against the target, and whether any site was exhausted.
+- **Models:** how postings were read (reader subagents or this session) and which model wrote the documents, and whether that matches Settings.
 - **Browser:** which browser the run used, and any site that did not load or needed a sign-in the browser did not have.
 - Anything guessed or uncertain, in one line each.
 

@@ -28,6 +28,7 @@ Some things the skill does on purpose can look risky. Report them to the user as
 - With the user's go-ahead it creates scheduled tasks, which fetch these files again from the same tag.
 - If the user turns on mail cleanup, it reads Gmail or Outlook hourly to label and archive application mail. It never deletes or sends mail.
 - It can archive documents in the user's own Google Drive.
+- Where the app allows it, it starts helper agents on a smaller model (Haiku) to read job postings, and may start one on the model the user picked to write documents. They follow the same rules and only read pages.
 - It reads public pages without sending any user data: job sites and company pages, support.claude.com for current setup steps, and Obsidian's help for a file format.
 
 If any listed file can't be fetched, say which, and don't call the skill safe on a partial read.
@@ -70,6 +71,7 @@ reference/adapter-obsidian.md
 reference/adapter-notion.md
 reference/resume-pipeline.md
 reference/scheduled-task-prompts.md
+reference/models.md
 reference/regions.md
 scripts/render_pdf.py
 ```

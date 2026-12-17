@@ -9,12 +9,18 @@ Ask these as choices, two or three per turn. State the default each time.
 5. **Consent boxes.** Default and minimum: every consent, terms, privacy, background check or attestation box needs their yes for that form, so the form is held at Submit. Ask whether there are kinds of box they want raised first in the report. They cannot pre-approve boxes in general. Say why: these are legal statements made in their name.
 6. **Dedupe window.** Default 3 months: the same job at the same company is skipped if applied to within the window.
 7. **Cover letters.** When a form makes the letter optional: always attach one (default), or only when required?
-8. **Report.** Where the end-of-run report goes: this chat (default), and whether they also want it written to a page.
+8. **Writing model.** Ask which model tailors the resumes and cover letters and drafts tailored answers. Offer these, in this order:
+   1. Fable, medium effort (recommended)
+   2. Opus, high effort
+   3. Opus, medium effort
+
+   Say this with the question: job postings are already read quickly, accurately and cheaply by the Haiku model, so this choice only covers the writing. Fable is recommended for the best understanding of their records and the best tailoring. Also say that where the app doesn't let the skill choose models, runs use whatever model the session or scheduled task runs on, and the report says which model wrote the documents. See `reference/models.md`.
+9. **Report.** Where the end-of-run report goes: this chat (default), and whether they also want it written to a page.
 
 Then ask the open question, in these words: "Is there any preference I have not asked about?" Turn each answer into a plain rule on the playbook.
 
 ## Write
 
-- Playbook: Run mode, Policies and Settings sections.
+- Playbook: Run mode, Policies and Settings sections, including "Reading job postings" (Haiku, high effort) and "Tailoring and writing" (their choice).
 - Job sites page: the list of sites the user allowed that need an account (phase 6 completes it).
 - Change log entries, Setup state.

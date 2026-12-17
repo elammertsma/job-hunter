@@ -41,7 +41,7 @@ Run in order. Each is resumable. After each phase, write its result to the works
 | 2 Storage | `phases/02-storage.md` | Notion or Obsidian verified, archive location, pages and Applications created. |
 | 3 Baseline documents | `phases/03-baseline-docs.md` | Resume and letters stored as bases, confirmed profile, region and language. |
 | 4 Fit interview | `phases/04-fit-interview.md` | Fit criteria in the playbook. |
-| 5 Playbook preferences | `phases/05-playbook-prefs.md` | Run mode and policies in the playbook. |
+| 5 Playbook preferences | `phases/05-playbook-prefs.md` | Run mode, policies and the writing model in the playbook. |
 | 6 Job sites | `phases/06-job-sites.md` | Job sites page. |
 | 7 Tailoring rules | `phases/07-tailoring.md` | Tailoring rules page. |
 | 8 Q&A interview | `phases/08-qa-interview.md` | Application Q&A bank. |
@@ -77,6 +77,7 @@ Phases and runs never name a storage tool. They use eight operations: read a pag
 
 ## Other references
 
+- `reference/models.md`: which model reads postings and which writes, with the fallback when the session can't start subagents. Read before every run.
 - `reference/resume-pipeline.md`: how to tailor and render documents. Read before any tailoring.
 - `reference/ai-tells.md`: copied into the voice page in phase 10.
 - `reference/regions.md`: regional form conventions. Read in phases 3 and 8.

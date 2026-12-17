@@ -11,8 +11,11 @@ Honest applications, automagically submitted.
 
 ## What it does
 
-Once it's set up, Job Hunter runs every day from the Claude desktop app:
+Job Hunter runs from the Claude desktop app:
 
+- It runs setup once, interviewing you to get to know you, your preferences, your writing style and stories that matter. **This can take up to 2 hours, one time,** as you provide necessary information.
+
+Then it runs daily at the time you specify, on your local computer:
 - It finds roles that match what you told it you're looking for.
 - It tailors your resume and cover letter for each role, using only facts you gave it.
 - It fills out application forms in your own browser, where you're already signed in to your job sites.
@@ -46,7 +49,7 @@ A lot of job sites restrict automated use in their terms. During setup, Job Hunt
 - To turn resumes into PDFs: Python 3, plus Chrome, Edge or Chromium for HTML resumes, or LibreOffice or Microsoft Word for `.docx` resumes. Google Docs export through the Drive connector, so they don't need any of that.
 - Optional: Google Drive to archive your documents, and Gmail or Outlook to clean up application mail.
 
-Scheduled runs only start while your computer is awake and the desktop app is open. Keep an eye on usage too. Ten tailored applications a day in a browser takes a big bite out of a plan's allowance, so pick a daily target you're comfortable with.
+Scheduled runs only start while your computer is awake and the desktop app is open. Keep an eye on usage too. Ten tailored applications a day in a browser takes a big bite out of a plan's allowance, so pick a daily target you're comfortable with. To keep the cost down, Job Hunter reads job postings with Haiku, which is quick, accurate and cheap, and saves the bigger model you pick during setup (Fable is recommended) for tailoring your resume and cover letters. Where the app doesn't let it start helper agents, everything runs on the session's own model instead.
 
 ## Install
 
@@ -120,7 +123,7 @@ Setup is an interview in thirteen phases, and it takes more than one sitting. Yo
 | 2. Storage | Notion or Obsidian, where to archive documents, and creating the pages and the Applications table. |
 | 3. Baseline documents | Your resume and, if you have them, cover letters. You confirm the profile it pulls out, plus your region, language and spelling. |
 | 4. Fit interview | Titles, location and work setup, what makes a role a good or bad fit, your pay floor, travel, work authorization and companies to skip. |
-| 5. Playbook preferences | Approval or auto-apply, easy-apply flows, sites that need an account, consent boxes and how long to wait before reapplying to the same job. |
+| 5. Playbook preferences | Approval or auto-apply, easy-apply flows, sites that need an account, consent boxes, how long to wait before reapplying to the same job, and which model writes your documents. |
 | 6. Job sites | Sites to use and to skip for your roles and region, each with a reason. You opt in to each site. |
 | 7. Tailoring rules | What it may change on your resume, how long your cover letters should be, and whether to use a tagline. |
 | 8. Q&A interview | Your answers and stories for common application questions. |
@@ -177,7 +180,7 @@ skill/
   phases/                       the thirteen setup phases, loaded one at a time
   templates/                    page bodies with {placeholders}
   interviews/                   question scripts and writing prompts
-  reference/                    hard rules, AI tells, storage adapters, resume pipeline, regions, scheduled tasks
+  reference/                    hard rules, AI tells, storage adapters, resume pipeline, regions, scheduled tasks, models
   scripts/render_pdf.py         HTML or .docx to PDF, with a page count check
 tests/
   persona/                      a made-up person: resume, writing samples and answers
