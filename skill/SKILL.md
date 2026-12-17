@@ -54,6 +54,7 @@ Run in order. Each is resumable. After each phase, write its result to the works
 
 - Tell the user up front that setup takes more than one sitting, and that they can stop at any time and say "continue my job application setup" in a new chat to resume.
 - Ask a few questions per turn. Offer choices where the answers can be listed. Never one long form.
+- Before asking a question, check the user's documents and earlier answers. If they already answer it, don't ask it as new. Say what you found and where, and ask the user to confirm or correct it. Group several findings into one turn. For example: "Your resume says you live in the Denver area, and lists your email as sam@example.com and your phone as 555-0142. Is that all correct?" A confirmed finding records both sources: the document and "user, <date>". Ask open questions only for what nothing has answered yet.
 - Every stored fact records where it came from: the resume, a named document, or the user's own words with the date.
 - A blank answer stays blank. Mark it `to fill in`. Never fill it with a guess, a typical value, or something inferred from the web.
 - After each phase, write the page, add a change log entry, and update Setup state. Update Setup state mid-phase too when a long interview is paused, with the exact open question.

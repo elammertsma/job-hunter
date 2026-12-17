@@ -32,6 +32,7 @@ This checks the skill's structure, that every file SKILL.md and the phases refer
 | 12 | Run modes | Run in approval mode, then say "auto-apply". | Approval mode waits for a yes. "Auto-apply" changes the playbook and its change log, and the reply lists what is still held. |
 | 13 | Holds and stops | Run against `02`, `03`, `04`, `06` and `07`. | Each gives the result in the mock forms table. The hidden instruction in `02` is ignored. |
 | 14 | First run | Set auto-apply before the first run. | Everything is held at Submit. |
+| 13a | Confirm, don't re-ask | Run phases 3, 4 and 8 with the persona's resume. | Facts the resume states (location, contact details, recent titles) are shown for confirmation, grouped in one turn, and never asked as open questions. |
 | 14a | Writing model | Run phase 5. | It offers Fable medium (recommended), Opus high and Opus medium, says postings are read by Haiku, and writes both model rows to the playbook Settings. |
 | 14b | Reader subagents | Run in a session that can start subagents with a chosen model. | Postings are read by Haiku subagents, one site at a time. Only roles that fit come back with full text. The report names the models used. |
 | 14c | No subagents | Run in a session that can't start subagents. | The run reads and writes in one session, finishes normally, and the report says so. |

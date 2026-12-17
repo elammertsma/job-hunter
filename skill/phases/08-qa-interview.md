@@ -6,7 +6,7 @@ This is the longest phase. Say so, and pause whenever the user wants. Record the
 
 ## Order
 
-1. **Contact, links and identity.** Already seeded from the profile. Confirm, and ask which email and phone to use on forms.
+1. **Contact, links and identity.** Already seeded from the profile. Confirm what you found in one turn (for example: "Your resume lists sam@example.com and 555-0142. Should I use those on forms?"), and ask only for what's missing.
 2. **Logistics and eligibility.** Location, work setup, relocation, travel, work authorization, pay, start date, notice period, education, languages, referrals. Much of this came from phase 4. Ask only what is still blank.
 3. **Yes or no screening defaults.** For example: 18 or over, willing to take an assessment, previously worked at this company. Ask each one. Never assume a yes.
 4. **Voluntary self-identification.** Region-aware. Explain that every answer defaults to "decline to answer" and stays that way unless they set it. Ask once whether they want to set any. Never guess, infer or suggest an answer. Never ask about government ID numbers, bank details, date of birth or criminal history. Those are never stored.
