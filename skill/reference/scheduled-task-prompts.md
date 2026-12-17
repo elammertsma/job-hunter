@@ -47,7 +47,7 @@ Each scheduled task has its own permission (approval) setting. After creating ea
 
 1. Tell the user which setting the task got, in plain words: whether a run will stop and wait for them to approve actions, or proceed on its own.
 2. Tell them how to change it: on the task's detail page, through Edit.
-3. Suggest they click "Run now" once while watching, and answer any permission prompts with "always allow" for the actions they are comfortable with. A run that is waiting on a prompt does nothing until they answer it in that run's session.
+3. Suggest they click "Run now" once while watching, and answer permission prompts with "always allow" only for routine actions they are comfortable with, such as reading and navigating pages and editing their workspace. They can keep approving the rest by hand. A run that is waiting on a prompt does nothing until they answer it in that run's session.
 4. Record the setting in Setup state.
 
 This setting is separate from the playbook's run mode. Approval mode in the playbook means "ask me before applying to these roles". The task's permission setting controls whether tool actions need a click.
