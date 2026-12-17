@@ -15,12 +15,17 @@ Ask these as choices, two or three per turn. State the default each time.
    3. Opus, medium effort
 
    Say this with the question: job postings are already read quickly, accurately and cheaply by the Haiku model, so this choice only covers the writing. Fable is recommended for the best understanding of their records and the best tailoring. Also say that where the app doesn't let the skill choose models, runs use whatever model the session or scheduled task runs on, and the report says which model wrote the documents. See `reference/models.md`.
-9. **Report.** Where the end-of-run report goes: this chat (default), and whether they also want it written to a page.
+9. **Checking pages for changes.** Ask how runs should pick up edits the user makes to the playbook, job sites, tailoring rules and voice pages:
+   1. Check every run (default, recommended): each run reads those pages in full. Less effort for the user, since any edit counts from the next run, but each run costs slightly more.
+   2. When I tell you: setup builds a shorter Run brief from those pages, and runs read that instead. A bit cheaper per run, but edits to, for example, the writing rules or the playbook won't count until the user tells Claude they changed something ("I changed my tailoring rules").
+
+   The Q&A bank, Experiences and the hard rules are read in full either way.
+10. **Report.** Where the end-of-run report goes: this chat (default), and whether they also want it written to a page.
 
 Then ask the open question, in these words: "Is there any preference I have not asked about?" Turn each answer into a plain rule on the playbook.
 
 ## Write
 
-- Playbook: Run mode, Policies and Settings sections, including "Reading job postings" (Haiku, high effort) and "Tailoring and writing" (their choice).
+- Playbook: Run mode, Policies and Settings sections, including "Reading job postings" (Haiku, high effort) and "Tailoring and writing" (their choice), and "Check pages for changes".
 - Job sites page: the list of sites the user allowed that need an account (phase 6 completes it).
 - Change log entries, Setup state.

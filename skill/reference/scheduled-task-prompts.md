@@ -25,6 +25,12 @@ Read the Daily application playbook in [workspace] and follow it. Send one repor
 
 Model: if the scheduling tool or the task page lets you choose the task's model and effort, set them to the playbook's "Tailoring and writing" setting, so the run writes on that model without a writer subagent. If you can't set it, tell the user where to set it on the task page. The run still works: reading goes to Haiku subagents where the session allows, and the report says which model wrote.
 
+If "Check pages for changes" is "When I tell you", use this prompt instead:
+
+```
+Read the Run brief in [workspace] and follow it as the Daily application playbook. Send one report at the end.
+```
+
 `[workspace]` is the location from Setup state, for example the Notion page "Job applications" or the folder path of the vault's `Job applications` folder. Add nothing else to the prompt. Behavior belongs on the playbook page, where the user can edit it.
 
 ## Task 2: Mail cleanup (only if turned on)

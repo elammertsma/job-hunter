@@ -61,6 +61,7 @@ templates/voice.md
 templates/application-note.md
 templates/changelog.md
 templates/setup-state.md
+templates/run-brief.md
 interviews/fit-criteria.md
 interviews/application-questions.md
 interviews/voice-interview.md
