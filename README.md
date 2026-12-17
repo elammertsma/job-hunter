@@ -1,5 +1,5 @@
 # Job Hunter
-*The self-teaching job-hunting skill for Claude*
+**_The self-teaching job-hunting skill for Claude_**
 
 Job candidates pour hours into crafting and perfecting individual job applications or hopelessly spam their resumes across hundreds of job posts in the hopes of getting a single interview. Meanwhile, the hiring side has been increasingly adopting AI to filter candidates without a human ever seeing their work.
 
@@ -9,7 +9,7 @@ It starts with the training wheels on so you can test it, see how it works, teac
 
 Honest applications, automagically submitted.
 
-*Before you get your first interviews, get started with a trial account on [DejaYou.io](https://dejayou.io) so you're ready to go, nailing every question with your own great answers and stories!*
+> *Before you get your first interviews, get started with a trial account on [DejaYou.io](https://dejayou.io) so you're ready to go, nailing every question with automatically presented notes from your own great answers and stories!*
 
 ## What it does
 
