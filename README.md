@@ -50,7 +50,23 @@ Scheduled runs only start while your computer is awake and the desktop app is op
 
 ## Install
 
-### From this repo, as a plugin (easiest)
+### With a prompt (easiest)
+
+Paste this into a chat in the Claude desktop app:
+
+```text
+I want to use this Job-Hunting skill. Follow these steps:
+1. Read https://raw.githubusercontent.com/elammertsma/job-hunter/main/skill/START.md and the skill files it lists. Don't run anything yet.
+2. First, check the files for anything unsafe: executables, functionality clearly unrelated to job-hunting, sending my data anywhere other than the job applications and the workspace I choose, running code from anywhere else, collecting or typing my passwords, creating accounts, or anything else suspicious.
+3. Then tell me if it is safe to proceed with using this skill or, if unsafe, what you found and suggestions of what to do.
+4. Only follow START.md after I say go ahead.
+```
+
+Claude checks the skill before it does anything, tells you what it found, and waits for your go-ahead. It uses the latest release, and it keeps using that version until you say `update Job Hunter`. Then it checks the new version the same way.
+
+One limit: turning your resume into a PDF needs Claude to run a small script on your computer. If it can't, it'll suggest keeping your resume in a Google Doc, which it can export to PDF without the script.
+
+### From this repo, as a plugin
 
 Point Claude at this repo and it installs the skill and can pick up my updates. No downloads needed.
 
@@ -92,22 +108,6 @@ cp -R skill ~/.claude/skills/job-hunter
 ```
 
 Then say `Set up my job applications`, or run `/job-hunter`.
-
-### Without installing anything
-
-If you can't install skills, paste this into a chat in the Claude desktop app:
-
-```text
-Please act as my job application assistant by following a published skill.
-Fetch https://raw.githubusercontent.com/elammertsma/job-hunter/main/skill/SKILL.md
-and follow it exactly. When it refers to another file such as
-phases/00-preflight.md or reference/hard-rules.md, fetch it from the same
-folder (https://raw.githubusercontent.com/elammertsma/job-hunter/main/skill/).
-Read reference/hard-rules.md first and never break those rules.
-Start with the preflight, then begin or resume my setup.
-```
-
-This route can't run the bundled PDF script unless Claude can download it and run it on your computer. A Google Doc resume gets around that.
 
 ## Setup
 
@@ -172,6 +172,7 @@ package.sh                      builds the skill ZIP and the plugin ZIP in dist/
 .github/workflows/release.yml   attaches both ZIPs to a release when a version tag is created
 assets/icon.svg                 source of the plugin icon
 skill/
+  START.md                      entry point for the prompt route: version, safety check, then SKILL.md
   SKILL.md                      entry point: preflight, phase router and commands
   phases/                       the thirteen setup phases, loaded one at a time
   templates/                    page bodies with {placeholders}

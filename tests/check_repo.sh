@@ -30,6 +30,11 @@ while IFS= read -r field; do
   grep -q "^$field:" skill/templates/application-note.md || note "application-note.md lacks field '$field'"
 done < <(awk '/^## Applications schema/{f=1} f&&/^\| /{print}' skill/phases/02-storage.md | sed -n '3,$p' | cut -d'|' -f2 | sed 's/^ *//;s/ *$//')
 
+# 4b. START.md lists every skill file, and nothing else
+listed=$(awk '/^Files:/{f=1;next} f&&/^```$/{n++; if(n==2) exit; next} f&&n==1{print}' skill/START.md | sort)
+actual=$(cd skill && find . -type f ! -name START.md ! -path '*/__pycache__/*' | sed 's#^\./##' | sort)
+[ "$listed" = "$actual" ] || { note "START.md file list does not match the skill folder"; diff <(echo "$listed") <(echo "$actual"); }
+
 # 5. Render the persona bases
 out=$(mktemp -d)
 python3 skill/scripts/render_pdf.py tests/persona/resume-base-v1.0.html "$out/html.pdf" --expect-pages 1 || note "HTML render failed"
