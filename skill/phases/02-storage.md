@@ -35,9 +35,9 @@ Using the adapter:
 3. Create a change log for every page except Setup state, from `templates/changelog.md`.
 4. Create Applications with every field in the schema below. For Obsidian, also create the table view and a `Base documents` folder.
 5. Copy `reference/hard-rules.md` into the playbook's Limits section, word for word. Drop its top heading and lower its other headings one level so they sit under Limits.
-6. In the playbook's Settings, set "Dry runs still required" to 1, "Schedule state" to "Not scheduled yet" and "Last completed run" to "none".
+6. In the playbook's Settings, copy the browser choice from Setup state, set "If my browser is not reachable" to "Stop and report" (phase 5 asks about it), and set "Dry runs still required" to 1, "Schedule state" to "Not scheduled yet" and "Last completed run" to "none".
 
-Every page opens with the same two notes, already in the templates: the run rereads this page before using it, and the user's edits win.
+Every page opens with the same two notes, already in the templates: each run reads this page fresh before using it, and the user's edits win.
 
 ## Applications schema
 

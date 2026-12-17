@@ -6,7 +6,7 @@ Wizard progress and open items. The skill reads this page first in every session
 - Workspace location: {location}
 - Document archive: {location}
 - Last preflight: {date}
-- Browser test: {pass_or_fail_and_date}
+- Browser: {own_or_builtin} ({tool_name}), tested {date}{declined_note}
 - PDF converters: HTML {present_or_missing}, docx {present_or_missing}
 - Notion file upload test: {result_or_not_applicable}
 - Setup started: {date}

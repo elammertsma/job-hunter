@@ -23,6 +23,8 @@ The daily run needs a browser on the user's computer. A task can be scheduled in
 Read the Daily application playbook in [workspace] and follow it. Send one report at the end.
 ```
 
+Model: if the scheduling tool or the task page lets you choose the task's model and effort, set them to the playbook's "Tailoring and writing" setting, so the run writes on that model without a writer subagent. If you can't set it, tell the user where to set it on the task page. The run still works: reading goes to Haiku subagents where the session allows, and the report says which model wrote.
+
 `[workspace]` is the location from Setup state, for example the Notion page "Job applications" or the folder path of the vault's `Job applications` folder. Add nothing else to the prompt. Behavior belongs on the playbook page, where the user can edit it.
 
 ## Task 2: Mail cleanup (only if turned on)
@@ -47,7 +49,7 @@ Each scheduled task has its own permission (approval) setting. After creating ea
 
 1. Tell the user which setting the task got, in plain words: whether a run will stop and wait for them to approve actions, or proceed on its own.
 2. Tell them how to change it: on the task's detail page, through Edit.
-3. Suggest they click "Run now" once while watching, and answer any permission prompts with "always allow" for the actions they are comfortable with. A run that is waiting on a prompt does nothing until they answer it in that run's session.
+3. Suggest they click "Run now" once while watching, and answer permission prompts with "always allow" only for routine actions they are comfortable with, such as reading and navigating pages and editing their workspace. They can keep approving the rest by hand. A run that is waiting on a prompt does nothing until they answer it in that run's session.
 4. Record the setting in Setup state.
 
 This setting is separate from the playbook's run mode. Approval mode in the playbook means "ask me before applying to these roles". The task's permission setting controls whether tool actions need a click.

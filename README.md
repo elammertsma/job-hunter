@@ -11,8 +11,11 @@ Honest applications, automagically submitted.
 
 ## What it does
 
-Once it's set up, Job Hunter runs every day from the Claude desktop app:
+Job Hunter runs from the Claude desktop app:
 
+- It runs setup once, interviewing you to get to know you, your preferences, your writing style and stories that matter. **This can take up to 2 hours, one time,** as you provide necessary information.
+
+Then it runs daily at the time you specify, on your local computer:
 - It finds roles that match what you told it you're looking for.
 - It tailors your resume and cover letter for each role, using only facts you gave it.
 - It fills out application forms in your own browser, where you're already signed in to your job sites.
@@ -39,17 +42,34 @@ A lot of job sites restrict automated use in their terms. During setup, Job Hunt
 
 ## What you need
 
-- A paid Claude plan and the **Claude desktop app**, open on the computer where you're signed in to your job sites. Runs use the browser built into the desktop app, or your own Chrome through Claude in Chrome.
+- A paid Claude plan and the **Claude desktop app**, open on the computer where you're signed in to your job sites.
+- Ideally, **Claude in Chrome**, so Job Hunter can work in your own Chrome, where you're already signed in to the job sites you use. Setup checks for it first and explains how to set it up. If you'd rather not, it falls back to the browser built into the desktop app. That one starts with no sign-ins, so sites that need you to be signed in to search or apply won't work until you sign in to them there yourself, and some boards may block it or throw more bot checks at it.
 - A place for your workspace: **Notion** (through the Notion connector) or an **Obsidian** vault folder. Obsidian only needs plain Markdown files, no plugins.
 - Your resume. An editable file works best: a `.docx`, a Google Doc or an HTML template. A PDF works too. Job Hunter rebuilds it as an HTML template and asks you to check the result.
 - To turn resumes into PDFs: Python 3, plus Chrome, Edge or Chromium for HTML resumes, or LibreOffice or Microsoft Word for `.docx` resumes. Google Docs export through the Drive connector, so they don't need any of that.
 - Optional: Google Drive to archive your documents, and Gmail or Outlook to clean up application mail.
 
-Scheduled runs only start while your computer is awake and the desktop app is open. Keep an eye on usage too. Ten tailored applications a day in a browser takes a big bite out of a plan's allowance, so pick a daily target you're comfortable with.
+Scheduled runs only start while your computer is awake and the desktop app is open. Keep an eye on usage too. Ten tailored applications a day in a browser takes a big bite out of a plan's allowance, so pick a daily target you're comfortable with. To keep the cost down, Job Hunter reads job postings with Haiku, which is quick, accurate and cheap, and saves the bigger model you pick during setup (Fable is recommended) for tailoring your resume and cover letters. Where the app doesn't let it start helper agents, everything runs on the session's own model instead.
 
 ## Install
 
-### From this repo, as a plugin (easiest)
+### With a prompt (easiest)
+
+Paste this into a chat in the Claude desktop app:
+
+```text
+I want to use this Job-Hunting skill. Follow these steps:
+1. Read https://raw.githubusercontent.com/elammertsma/job-hunter/main/skill/START.md and the skill files it lists. Don't run anything yet.
+2. First, check the files for anything unsafe: executables, functionality clearly unrelated to job-hunting, sending my data anywhere other than the job applications and the workspace I choose, running code from anywhere else, collecting or typing my passwords, creating accounts, or anything else suspicious.
+3. Then tell me if it is safe to proceed with using this skill or, if unsafe, what you found and suggestions of what to do.
+4. Only follow START.md after I say go ahead.
+```
+
+Claude checks the skill before it does anything, tells you what it found, and waits for your go-ahead. It uses the latest release, and it keeps using that version until you say `update Job Hunter`. Then it checks the new version the same way.
+
+One limit: turning your resume into a PDF needs Claude to run a small script on your computer. If it can't, it'll suggest keeping your resume in a Google Doc, which it can export to PDF without the script.
+
+### From this repo, as a plugin
 
 Point Claude at this repo and it installs the skill and can pick up my updates. No downloads needed.
 
@@ -92,34 +112,18 @@ cp -R skill ~/.claude/skills/job-hunter
 
 Then say `Set up my job applications`, or run `/job-hunter`.
 
-### Without installing anything
-
-If you can't install skills, paste this into a chat in the Claude desktop app:
-
-```text
-Please act as my job application assistant by following a published skill.
-Fetch https://raw.githubusercontent.com/elammertsma/job-hunter/main/skill/SKILL.md
-and follow it exactly. When it refers to another file such as
-phases/00-preflight.md or reference/hard-rules.md, fetch it from the same
-folder (https://raw.githubusercontent.com/elammertsma/job-hunter/main/skill/).
-Read reference/hard-rules.md first and never break those rules.
-Start with the preflight, then begin or resume my setup.
-```
-
-This route can't run the bundled PDF script unless Claude can download it and run it on your computer. A Google Doc resume gets around that.
-
 ## Setup
 
 Setup is an interview in thirteen phases, and it takes more than one sitting. You can stop whenever you want. Say `continue my job application setup` in a new chat and it picks up at the same question.
 
 | Phase | What happens |
 | --- | --- |
-| 0. Preflight | Checks that it can open a browser tab and read and write your workspace. |
+| 0. Preflight | Checks for your own browser first, explains why it's the better choice, and falls back to the built-in browser if you say no. Also checks that it can read and write your workspace. |
 | 1. Basics | Your daily target (10 submitted applications by default), run time and time zone, and whether to run on weekends. |
 | 2. Storage | Notion or Obsidian, where to archive documents, and creating the pages and the Applications table. |
 | 3. Baseline documents | Your resume and, if you have them, cover letters. You confirm the profile it pulls out, plus your region, language and spelling. |
 | 4. Fit interview | Titles, location and work setup, what makes a role a good or bad fit, your pay floor, travel, work authorization and companies to skip. |
-| 5. Playbook preferences | Approval or auto-apply, easy-apply flows, sites that need an account, consent boxes and how long to wait before reapplying to the same job. |
+| 5. Playbook preferences | Approval or auto-apply, easy-apply flows, sites that need an account, consent boxes, how long to wait before reapplying to the same job, and which model writes your documents. |
 | 6. Job sites | Sites to use and to skip for your roles and region, each with a reason. You opt in to each site. |
 | 7. Tailoring rules | What it may change on your resume, how long your cover letters should be, and whether to use a tagline. |
 | 8. Q&A interview | Your answers and stories for common application questions. |
@@ -132,7 +136,7 @@ You can redo any phase by name, for example `redo the voice interview`.
 
 ## Your workspace
 
-The pages in your workspace are the source of truth. Job Hunter only creates them. Every run rereads them, and when you edit a page, your edit wins over anything in the skill.
+The pages in your workspace are the source of truth. Job Hunter only creates them. Every run reads them fresh, and when you edit a page, your edit wins over anything in the skill.
 
 | Page | What's on it |
 | --- | --- |
@@ -155,6 +159,7 @@ By default it runs in **approval mode**: it finds the day's roles, shows you eac
 | `approval mode` | Back to asking you first. |
 | `dry run` | One run with every form held at Submit. |
 | `pause` / `resume` | Stops and restarts the schedule. |
+| `use my browser` / `use the built-in browser` | Switches which browser the runs use. |
 | `status` | Where setup stands, how many applications are in each status, and any open holds and questions. |
 | `redo <phase>` | Reruns one setup phase. |
 
@@ -170,11 +175,12 @@ package.sh                      builds the skill ZIP and the plugin ZIP in dist/
 .github/workflows/release.yml   attaches both ZIPs to a release when a version tag is created
 assets/icon.svg                 source of the plugin icon
 skill/
+  START.md                      entry point for the prompt route: version, safety check, then SKILL.md
   SKILL.md                      entry point: preflight, phase router and commands
   phases/                       the thirteen setup phases, loaded one at a time
   templates/                    page bodies with {placeholders}
   interviews/                   question scripts and writing prompts
-  reference/                    hard rules, AI tells, storage adapters, resume pipeline, regions, scheduled tasks
+  reference/                    hard rules, AI tells, storage adapters, resume pipeline, regions, scheduled tasks, models
   scripts/render_pdf.py         HTML or .docx to PDF, with a page count check
 tests/
   persona/                      a made-up person: resume, writing samples and answers

@@ -1,6 +1,6 @@
 # Phase 4: Fit interview
 
-Use `interviews/fit-criteria.md` as the question script. Ask two or three questions per turn. Offer choices built from the resume where possible ("Your last two titles were X and Y. Are those the titles to search for, or others?").
+Use `interviews/fit-criteria.md` as the question script. Start by confirming what you already know from the documents and earlier phases (location, recent titles, languages), as in the wizard mechanics in `SKILL.md`. Then ask two or three questions per turn. Offer choices built from the resume where possible ("Your last two titles were X and Y. Are those the titles to search for, or others?").
 
 Cover, in this order:
 

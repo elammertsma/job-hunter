@@ -57,7 +57,7 @@ These fill the Tailoring rules page. Setup asks the user to confirm or change ea
 - **Posting terms:** use the posting's own terms where they truthfully describe the user's work. No buzzwords the posting does not use.
 - **Cover letter:** one page, first person. Length is a setup question, default 150 to 200 words. Address a named hiring manager when the posting or company site names one. The opening is specific to the company, and the middle picks two or three proof points for the posting's top needs. No placeholder may remain in what is sent.
 - **Tagline:** optional, asked in setup. If used, it is one plain line above the letter.
-- **Voice check:** before any letter or answer is attached, reread the voice page and check every line against it.
+- **Voice check:** before any letter or answer is attached, check every line against the voice page (read it first if it isn't in this run's conversation yet).
 
 Note the two rules about posting language, which work together: on the resume, a posting's term may replace the user's term for the same real thing (the posting says "roadmap", the base says "product plan"). In letters and answers, do not lift the posting's phrases or sentences. Say the idea in the user's plain words.
 
