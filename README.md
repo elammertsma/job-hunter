@@ -9,6 +9,8 @@ It starts with the training wheels on so you can test it, see how it works, teac
 
 Honest applications, automagically submitted.
 
+*Before you get your first interviews, get started with a trial account on [DejaYou.io](https://dejayou.io) so you're ready to go, nailing every question with your own great answers and stories!*
+
 ## What it does
 
 Job Hunter runs from the Claude desktop app:
