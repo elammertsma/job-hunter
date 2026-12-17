@@ -18,7 +18,6 @@ This page is the source of truth for the daily run. Rules are written as plain r
 | If my browser is not reachable | {stop_and_report_or_use_builtin} |
 | Reading job postings | {reader_model} |
 | Tailoring and writing | {writer_model} |
-| Check pages for changes | {every_run_or_when_told} |
 | Storage | {storage} at {workspace_location} |
 | Document archive | {archive_location} |
 | Region | {region} |
@@ -83,7 +82,7 @@ Apply, but mention in the report:
 
 ## Before every run
 
-1. If "Check pages for changes" is "Every run": read this page, then the Job sites page, and read the Tailoring rules, Q&A bank, Experiences and voice pages before first use in the run. If it is "When I tell you": the Run brief stands in for this page, the Job sites page, the Tailoring rules and the voice page. Read the Q&A bank and Experiences in full before first use either way.
+1. Read this page, then the Job sites page. Read the Tailoring rules, Q&A bank, Experiences and voice pages before first use in the run.
 2. Check that the browser in Settings can open a tab, and that the workspace can be read and written. If the user's own browser is set and cannot be reached, follow "If my browser is not reachable": stop and report (the default), or run in the built-in browser and say so in the report. If no browser can be reached, stop and report that the run needs the Claude desktop app open on the computer that is signed in to the job sites.
 3. If "Last completed run" in Settings is today, do not run again. Report that and stop. If this run started late (a catch-up after the computer was asleep), run normally and say so in the report.
 4. If the schedule state is Paused, stop and say so. "Not scheduled yet" does not stop a run the user asked for.

@@ -123,7 +123,7 @@ Setup is an interview in thirteen phases, and it takes more than one sitting. Yo
 | 2. Storage | Notion or Obsidian, where to archive documents, and creating the pages and the Applications table. |
 | 3. Baseline documents | Your resume and, if you have them, cover letters. You confirm the profile it pulls out, plus your region, language and spelling. |
 | 4. Fit interview | Titles, location and work setup, what makes a role a good or bad fit, your pay floor, travel, work authorization and companies to skip. |
-| 5. Playbook preferences | Approval or auto-apply, easy-apply flows, sites that need an account, consent boxes, how long to wait before reapplying to the same job, which model writes your documents, and whether runs check your pages for changes. |
+| 5. Playbook preferences | Approval or auto-apply, easy-apply flows, sites that need an account, consent boxes, how long to wait before reapplying to the same job, and which model writes your documents. |
 | 6. Job sites | Sites to use and to skip for your roles and region, each with a reason. You opt in to each site. |
 | 7. Tailoring rules | What it may change on your resume, how long your cover letters should be, and whether to use a tagline. |
 | 8. Q&A interview | Your answers and stories for common application questions. |
@@ -136,7 +136,7 @@ You can redo any phase by name, for example `redo the voice interview`.
 
 ## Your workspace
 
-The pages in your workspace are the source of truth. Job Hunter only creates them. Every run reads them fresh (or, if you chose to tell Job Hunter about changes, a shorter Run brief it rebuilds when you do), and when you edit a page, your edit wins over anything in the skill.
+The pages in your workspace are the source of truth. Job Hunter only creates them. Every run reads them fresh, and when you edit a page, your edit wins over anything in the skill.
 
 | Page | What's on it |
 | --- | --- |
@@ -147,7 +147,6 @@ The pages in your workspace are the source of truth. Job Hunter only creates the
 | Experiences | A table of your projects: goal, situation, action and result. |
 | [First name]'s voice | How you write, for applications and cover letters only. |
 | Setup state | Where you are in setup, and anything still open. |
-| Run brief | Only if you chose to tell Job Hunter about changes: a shorter copy of the playbook, job sites, tailoring rules and voice pages that runs read instead. |
 | Applications | One record per application: status, dates, posting, pay and documents, a copy of the job description, and every question and answer it entered. |
 
 ## Running it
@@ -161,7 +160,6 @@ By default it runs in **approval mode**: it finds the day's roles, shows you eac
 | `dry run` | One run with every form held at Submit. |
 | `pause` / `resume` | Stops and restarts the schedule. |
 | `use my browser` / `use the built-in browser` | Switches which browser the runs use. |
-| `I changed <page>` | If you chose to tell Job Hunter about changes, it picks up your edits to that page. |
 | `status` | Where setup stands, how many applications are in each status, and any open holds and questions. |
 | `redo <phase>` | Reruns one setup phase. |
 
